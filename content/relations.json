@@ -1,0 +1,14 @@
+[
+  { "source": "world", "target": "economy", "label": "暮らし" },
+  { "source": "world", "target": "crime", "label": "選択と代償" },
+  { "source": "crime", "target": "ncpd", "label": "事件対応" },
+  { "source": "ncpd", "target": "maxtac", "label": "脅威の段階" },
+  { "source": "crime", "target": "inventory", "label": "所持品への影響" },
+  { "source": "inventory", "target": "medical", "label": "生存" },
+  { "source": "medical", "target": "trauma", "label": "緊急対応" },
+  { "source": "economy", "target": "cyberware", "label": "導入・維持" },
+  { "source": "medical", "target": "cyberware", "label": "身体" },
+  { "source": "technology", "target": "world", "label": "実現基盤" },
+  { "source": "technology", "target": "ncpd", "label": "システム基盤" },
+  { "source": "technology", "target": "inventory", "label": "システム基盤" }
+]

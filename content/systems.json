@@ -1,0 +1,12 @@
+[
+  { "id": "world", "categoryId": "world", "title": "自由と代償", "status": "concept", "summary": "運営ルールで行動を縛るのではなく、ゲーム内の仕組みと他者の反応から選択の結果が生まれる世界を目指す。", "specId": "world" },
+  { "id": "economy", "categoryId": "economy", "title": "街で生きる", "status": "concept", "summary": "職業・収入・取引を通じて、犯罪以外にも街で暮らす選択肢をつくる構想。", "specId": "economy" },
+  { "id": "crime", "categoryId": "crime", "title": "リスクのある選択", "status": "concept", "summary": "犯罪や略奪を扱い、成功だけでなく発覚・損失・報復などの余波もシステムで表現する構想。", "specId": "crime" },
+  { "id": "ncpd", "categoryId": "ncpd", "title": "街の治安対応", "status": "concept", "summary": "事件に対するNCPDの役割、情報、介入条件を検討する。詳細な手順は未確定。", "specId": "ncpd" },
+  { "id": "maxtac", "categoryId": "maxtac", "title": "高脅威への介入", "status": "concept", "summary": "MAXTACが登場する状況と、介入が街に与える影響を検討する。", "specId": "maxtac" },
+  { "id": "trauma", "categoryId": "trauma", "title": "緊急医療", "status": "concept", "summary": "トラウマチームによる救助・契約の体験を構想する。契約条件や挙動は未確定。", "specId": "trauma" },
+  { "id": "medical", "categoryId": "medical", "title": "負傷と生存", "status": "concept", "summary": "負傷や治療がプレイに意味を持ち、危険な選択に結果をもたらす仕組みを検討する。", "specId": "medical" },
+  { "id": "inventory", "categoryId": "inventory", "title": "所持品と喪失", "status": "concept", "summary": "持ち運べる物や、死亡・略奪時に何が起こるかを整理する。", "specId": "inventory" },
+  { "id": "cyberware", "categoryId": "cyberware", "title": "身体の拡張", "status": "concept", "summary": "サイバーウェアがキャラクターの能力や経済にどう関わるかを検討する。", "specId": "cyberware" },
+  { "id": "technology", "categoryId": "technology", "title": "運営を支える基盤", "status": "concept", "summary": "FiveMを中心とする技術基盤と、データ管理・継続運用の設計。", "specId": "technology" }
+]

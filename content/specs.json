@@ -1,0 +1,12 @@
+[
+  { "id": "world", "title": "世界観と基本思想", "categoryId": "world", "status": "concept", "summary": "自由な行動と、その選択に伴う代償をゲームの世界に組み込む。", "file": "world.md", "updated": "構想中" },
+  { "id": "economy", "title": "経済と職業", "categoryId": "economy", "status": "concept", "summary": "街で生活するための仕事や経済の方向性。", "file": "economy.md", "updated": "構想中" },
+  { "id": "crime", "title": "犯罪と略奪", "categoryId": "crime", "status": "concept", "summary": "自由な犯罪行為と、それに伴う危険・代償の表現。", "file": "crime.md", "updated": "構想中" },
+  { "id": "ncpd", "title": "NCPD", "categoryId": "ncpd", "status": "concept", "summary": "事件への対応と、治安システムの役割。", "file": "ncpd.md", "updated": "構想中" },
+  { "id": "maxtac", "title": "MAXTAC", "categoryId": "maxtac", "status": "concept", "summary": "高脅威状況での特殊部隊の役割。", "file": "maxtac.md", "updated": "構想中" },
+  { "id": "trauma", "title": "トラウマチーム", "categoryId": "trauma", "status": "concept", "summary": "契約と緊急救助の体験。", "file": "trauma.md", "updated": "構想中" },
+  { "id": "medical", "title": "医療と生存", "categoryId": "medical", "status": "concept", "summary": "負傷や治療を通じて生存に意味をもたせる。", "file": "medical.md", "updated": "構想中" },
+  { "id": "inventory", "title": "インベントリ", "categoryId": "inventory", "status": "concept", "summary": "所持品、運搬、紛失、回収に関する検討事項。", "file": "inventory.md", "updated": "構想中" },
+  { "id": "cyberware", "title": "サイバーウェア", "categoryId": "cyberware", "status": "concept", "summary": "身体拡張の価値と、ゲーム内での扱い。", "file": "cyberware.md", "updated": "構想中" },
+  { "id": "technology", "title": "技術基盤", "categoryId": "technology", "status": "concept", "summary": "FiveMサーバーの技術基盤と運用の方針。", "file": "technology.md", "updated": "構想中" }
+]

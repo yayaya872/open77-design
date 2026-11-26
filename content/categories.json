@@ -1,0 +1,12 @@
+[
+  { "id": "world", "title": "世界観・基本思想", "short": "WORLDVIEW", "color": "yellow", "summary": "自由な行動と、その結果として生じる代償をゲーム内の仕組みで描く。" },
+  { "id": "economy", "title": "経済・職業", "short": "ECONOMY", "color": "cyan", "summary": "プレイヤーの暮らしと街の経済を支える仕事・取引の構想。" },
+  { "id": "crime", "title": "犯罪・略奪", "short": "CRIME", "color": "red", "summary": "犯罪や略奪を可能にし、危険と損失が世界に残る仕組みを検討する。" },
+  { "id": "ncpd", "title": "NCPD", "short": "NCPD", "color": "cyan", "summary": "街の治安と事件への対応を担うシステムの構想。" },
+  { "id": "maxtac", "title": "MAXTAC", "short": "MAXTAC", "color": "red", "summary": "極めて危険な状況への介入を含む、特殊部隊の役割を検討する。" },
+  { "id": "trauma", "title": "トラウマチーム", "short": "TRAUMA TEAM", "color": "yellow", "summary": "契約や救助を通じた緊急医療対応のあり方を検討する。" },
+  { "id": "medical", "title": "医療・生存", "short": "SURVIVAL", "color": "cyan", "summary": "負傷・治療・生存がプレイに与える影響の構想。" },
+  { "id": "inventory", "title": "インベントリ", "short": "INVENTORY", "color": "yellow", "summary": "所持品、持ち運び、紛失や回収のルールを整理する。" },
+  { "id": "cyberware", "title": "サイバーウェア", "short": "CYBERWARE", "color": "red", "summary": "身体の拡張と、その導入・維持に関する構想。" },
+  { "id": "technology", "title": "技術基盤", "short": "TECH STACK", "color": "cyan", "summary": "サーバーを支える技術構成・運用・データの方針。" }
+]
