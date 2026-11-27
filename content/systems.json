@@ -1,5 +1,5 @@
 [
-  { "id": "world", "categoryId": "world", "title": "自由と代償", "status": "concept", "summary": "運営ルールで行動を縛るのではなく、ゲーム内の仕組みと他者の反応から選択の結果が生まれる世界を目指す。", "specId": "world" },
+  { "id": "world", "categoryId": "world", "title": "自由と代償", "status": "concept", "summary": "運営ルールで行動を縛るのではなく、ゲーム内の仕組みと他者の反応から選択の結果が生まれる世界を目指す。サーバールールは最小限の禁止事項のみに絞り、サイバーパンク的な暴力と無情が支配する空気を含む。", "specId": "world" },
   { "id": "economy", "categoryId": "economy", "title": "街で生きる", "status": "concept", "summary": "職業・収入・取引を通じて、犯罪以外にも街で暮らす選択肢をつくる構想。", "specId": "economy" },
   { "id": "crime", "categoryId": "crime", "title": "リスクのある選択", "status": "concept", "summary": "犯罪や略奪を扱い、成功だけでなく発覚・損失・報復などの余波もシステムで表現する構想。", "specId": "crime" },
   { "id": "ncpd", "categoryId": "ncpd", "title": "街の治安対応", "status": "concept", "summary": "事件に対するNCPDの役割、情報、介入条件を検討する。詳細な手順は未確定。", "specId": "ncpd" },

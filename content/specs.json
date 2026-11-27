@@ -1,5 +1,5 @@
 [
-  { "id": "world", "title": "世界観と基本思想", "categoryId": "world", "status": "concept", "summary": "自由な行動と、その選択に伴う代償をゲームの世界に組み込む。", "file": "world.md", "updated": "構想中" },
+  { "id": "world", "title": "世界観と基本思想", "categoryId": "world", "status": "concept", "summary": "FiveMとRustの中間。自由な行動と代償をゲームの仕組みで描き、サーバールールは最小限の禁止事項のみ。", "file": "world.md", "updated": "構想中" },
   { "id": "economy", "title": "経済と職業", "categoryId": "economy", "status": "concept", "summary": "街で生活するための仕事や経済の方向性。", "file": "economy.md", "updated": "構想中" },
   { "id": "crime", "title": "犯罪と略奪", "categoryId": "crime", "status": "concept", "summary": "自由な犯罪行為と、それに伴う危険・代償の表現。", "file": "crime.md", "updated": "構想中" },
   { "id": "ncpd", "title": "NCPD", "categoryId": "ncpd", "status": "concept", "summary": "事件への対応と、治安システムの役割。", "file": "ncpd.md", "updated": "構想中" },
